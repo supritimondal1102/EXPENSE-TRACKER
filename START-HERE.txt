@@ -1,0 +1,38 @@
+PennyWise — PERSONAL EXPENSE TRACKER
+
+This package contains the complete frontend source code, tests, configuration,
+and dependency lockfile. Login, sign-up, password reset and expense operations
+work with dummy data, without an AWS account.
+
+HOW TO RUN (Windows, macOS or Linux)
+1. Extract the ZIP first.
+2. Install Node.js 24 LTS if it is not installed.
+3. Open this folder in VS Code and open Terminal > New Terminal.
+4. Run: npm ci
+5. Run: npm run dev
+6. Open the local URL printed in the terminal.
+
+The initial npm ci needs an internet connection to download dependencies.
+Do not open index.html directly; use the development server above.
+
+SAMPLE LOGIN
+Email: alex@PennyWise.test
+Password: PennyWise123!
+Or create a new dummy account. New accounts start with no expenses.
+
+OTHER COMMANDS
+npm test        — Run automated tests.
+npm run build   — Check TypeScript and build the app.
+npm run preview — Serve the production build after building.
+
+README.md contains detailed instructions and the AWS integration contract.
+.env.example contains optional settings; dummy mode works without an .env file.
+
+NOTES
+This is a frontend simulation, not a deployed Lambda/DynamoDB backend.
+Use invented credentials and expenses. Password-reset codes appear on screen;
+no email is sent. Browser-saved accounts and expenses are not in this ZIP.
+The sample account is initialized automatically on first use.
+
+Installed dependencies, generated build output, and private environment files
+are omitted. npm ci and npm run build recreate the dependencies and build.
